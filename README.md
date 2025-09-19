@@ -34,5 +34,5 @@ Make sure you have the following installed:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yashseth391/Wasify.git
+git clone https://github.com/BVPawan/Wasify.git
 cd Wasify
