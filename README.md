@@ -36,6 +36,3 @@ Make sure you have the following installed:
 ```bash
 git clone https://github.com/yashseth391/Wasify.git
 cd Wasify
-=======
-# Wasify
->>>>>>> d99f8ea1952fc167aac623cd50f2ede5a818b6f5
