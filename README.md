@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Wasify - Real-time Waste Classification and Management
 
 **Wasify** is a mobile application designed to improve waste management by using machine learning to classify waste into 12 distinct categories. The app leverages the power of YOLO-based object detection for real-time waste classification, providing users with accurate sorting capabilities to promote recycling and reduce environmental waste.
@@ -35,3 +36,6 @@ Make sure you have the following installed:
 ```bash
 git clone https://github.com/yashseth391/Wasify.git
 cd Wasify
+=======
+# Wasify
+>>>>>>> d99f8ea1952fc167aac623cd50f2ede5a818b6f5
